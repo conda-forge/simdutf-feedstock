@@ -1,5 +1,5 @@
 {% set name = "simdutf" %}
-{% set version = "9.5.0" %}
+{% set version = "9.5.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/simdutf/simdutf/archive/refs/tags/v{{ version }}.zip
-  sha256: 964ac9ca8072ae59619bce3a6396abb8983dadce05dadffb54626ffe09b03df1
+  sha256: 7585fabe365d9cadd644dbdfc624b016753f26ba0e22ead33ca76a53e1109f1b
 
 build:
   number: 0
